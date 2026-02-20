@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "state": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "default",
+        "gj",
+        "mh",
+        "rj",
+        "mp",
+        "tg",
+        "tn"
+      ]
+    },
+    "homepage_datum": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::homepage-data.homepage-data"
+    }
+  }
+}

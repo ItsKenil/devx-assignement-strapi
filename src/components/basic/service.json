@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_basic_services",
+  "info": {
+    "displayName": "Service",
+    "icon": "server"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "component",
+      "component": "basic.service-card",
+      "repeatable": true,
+      "max": 4
+    }
+  },
+  "config": {}
+}

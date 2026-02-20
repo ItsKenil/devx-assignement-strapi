@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_basic_review_cards",
+  "info": {
+    "displayName": "Review Card",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "user_name": {
+      "type": "string"
+    },
+    "review_description": {
+      "type": "text"
+    },
+    "rating": {
+      "type": "integer",
+      "min": 1,
+      "max": 5
+    }
+  },
+  "config": {}
+}

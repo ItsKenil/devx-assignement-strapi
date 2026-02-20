@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_basic_reviews",
+  "info": {
+    "displayName": "Review",
+    "icon": "crown"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "component",
+      "component": "basic.review-card",
+      "repeatable": true,
+      "max": 4
+    }
+  },
+  "config": {}
+}

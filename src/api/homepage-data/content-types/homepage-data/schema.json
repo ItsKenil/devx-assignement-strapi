@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "homepage_datas",
+  "info": {
+    "singularName": "homepage-data",
+    "pluralName": "homepage-datas",
+    "displayName": "Homepage Data"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "dynamiczone",
+      "components": [
+        "basic.banner",
+        "basic.service",
+        "basic.about",
+        "basic.review"
+      ]
+    }
+  }
+}

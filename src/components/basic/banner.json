@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_basic_banners",
+  "info": {
+    "displayName": "Banner",
+    "icon": "archive"
+  },
+  "options": {},
+  "attributes": {
+    "banner_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "banner_text": {
+      "type": "string"
+    },
+    "banner_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
